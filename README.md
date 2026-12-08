@@ -17,19 +17,19 @@ Brazilian founder based in Portugal. I turn manual work into systems, and I sell
 
 - **[Akiral](https://akiral.com)**: a software studio that replaces manual work with AI agents and automation for small businesses: WhatsApp and Instagram agents, lead qualification, automatic scheduling and booking sites in production.
 - **Discaaí**: an outbound sales cockpit for phone and WhatsApp teams, with spreadsheet-to-call-queue in seconds, one-tap dialing and a live revenue dashboard.
-- **GapVolt**: EV charging infrastructure for Brazil, end to end: [mobile app](https://github.com/devHoff/gapvoltapp) with Pix payments, marketing site and an internal operating system for finance, imports and projects.
+- **A stealth EV charging startup in Brazil**: co-founding it and building the whole software stack: a mobile app with Pix payments, the marketing site and an internal operating system for finance, imports and projects.
 - **Uscene**: a native iOS and Android app for university and Erasmus students to find events, deals and discounts across Europe.
 
 ### 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**gapvoltapp**](https://github.com/devHoff/gapvoltapp) | EV charging app: charger map, live sessions, Pix wallet, owner dashboard | Expo · React Native · Supabase · Mercado Pago |
 | [**agentaugusta**](https://github.com/devHoff/agentaugusta) | Autonomous project-management agent with persistent client memory | Python · FastAPI · OpenAI |
 | [**sulmotors**](https://github.com/devHoff/sulmotors) | Automotive marketplace, from listing to payment | React · TypeScript · Supabase · Mercado Pago |
 | [**gensite**](https://github.com/devHoff/gensite) | Akiral's website | Next.js · Tailwind · Framer Motion |
 | [**Moodly**](https://github.com/devHoff/Moodly) | Swipe-for-friends Android app for university students (team project) | Kotlin · Spring Boot · MySQL |
 | [**txtrpg**](https://github.com/devHoff/txtrpg) | Terminal Pokémon-style RPG with save/load | Python |
+| [**countries**](https://github.com/devHoff/countries) | CLI that pulls live country data from a REST API | Python |
 
 ### 🛠️ Toolbox
 
