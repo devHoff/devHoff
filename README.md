@@ -17,7 +17,7 @@ Brazilian founder based in Portugal. I turn manual work into systems, and I sell
 
 - **[Akiral](https://akiral.com)**: a software studio that replaces manual work with AI agents and automation for small businesses: WhatsApp and Instagram agents, lead qualification, automatic scheduling and booking sites in production.
 - **Discaaí**: an outbound sales cockpit for phone and WhatsApp teams, with spreadsheet-to-call-queue in seconds, one-tap dialing and a live revenue dashboard.
-- **A stealth EV charging startup in Brazil**: co-founding it and building the whole software stack: a mobile app with Pix payments, the marketing site and an internal operating system for finance, imports and projects.
+- **A stealth EV charging startup in Brazil**: co-founding and building: a mobile app with Pix payments, the marketing site and an internal operating system for finance, imports and projects.
 - **Uscene**: a native iOS and Android app for university and Erasmus students to find events, deals and discounts across Europe.
 
 ### 🚀 Featured projects
